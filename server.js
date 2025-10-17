@@ -49,7 +49,7 @@ app.get('/tasks/:id', (req, res) => {
   const task = tasks.find(t => t.id === id);
   
   if (!task) {
-    return res.status(404).json({ error: 'Task not found' });
+    return res.status(404).json({ error: 'Task not found!' });
   }
   
   res.json(task);
